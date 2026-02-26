@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Mother's Day - From Adam Mostafa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+            overflow-x: hidden;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        /* Floating Hearts Animation */
+        .heart {
+            position: fixed;
+            top: -10%;
+            font-size: 20px;
+            animation: float 15s infinite linear;
+            opacity: 0.6;
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(110vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+        
+        /* Flower bloom animation */
+        .flower {
+            animation: bloom 3s ease-out forwards;
+            transform-origin: center bottom;
+        }
+        
+        @keyframes bloom {
+            0% {
+                transform: scale(0) rotate(-180deg);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(1) rotate(0deg);
+                opacity: 1;
+            }
+        }
+        
+        /* Text reveal animation */
+        .reveal-text {
+            animation: reveal 1.5s ease-out forwards;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        @keyframes reveal {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Photo card hover effect */
+        .photo-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .photo-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        
+        /* Gradient text */
+        .gradient-text {
+            background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fdf2f8;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ec4899;
+            border-radius: 5px;
+        }
+        
+        /* Pulse animation for CTA */
+        .pulse-glow {
+            animation: pulse-glow 2s infinite;
+        }
+        
+        @keyframes pulse-glow {
+            0%, 100% {
+                box-shadow: 0 0 20px rgba(236, 72, 153, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 40px rgba(236, 72, 153, 0.8);
+            }
+        }
+        
+        /* Signature animation */
+        .signature {
+            animation: signatureReveal 2s ease-out forwards;
+            opacity: 0;
+        }
+        
+        @keyframes signatureReveal {
+            0% {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-b from-pink-50 via-purple-50 to-pink-100 text-gray-800 relative">
+
+    <!-- Floating Hearts Background -->
+    <div id="hearts-container"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold gradient-text">Mom ❤️</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-gray-700 hover:text-pink-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                        <a href="#letter" class="text-gray-700 hover:text-pink-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Love Letter</a>
+                        <a href="#memories" class="text-gray-700 hover:text-pink-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Memories</a>
+                        <a href="#reasons" class="text-gray-700 hover:text-pink-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Why I Love You</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-br from-pink-200/30 via-purple-200/30 to-rose-200/30"></div>
+            <div class="absolute top-0 left-0 w-full h-full bg-[url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23ec4899\' fill-opacity=\'0.05\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-20"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+            <!-- From Adam Mostafa - Added at the beginning -->
+            <div class="mb-8 signature">
+                <p class="text-lg md:text-xl text-gray-600 font-light tracking-widest uppercase mb-2">From</p>
+                <p class="text-3xl md:text-4xl font-bold gradient-text font-serif italic">Adam Mostafa</p>
+                <div class="w-24 h-0.5 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="flower inline-block mb-6">
+                <svg class="w-24 h-24 mx-auto text-pink-500" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2C10.5 4 8 6 8 8c0 2.5 2 4 4 4s4-1.5 4-4c0-2-2.5-4-4-6zm0 10c-2 0-4 1-5 3s-1 4-1 6c0 2 2 3 4 3h4c2 0 4-1 4-3 0-2-1-4-1-6s-3-3-5-3z"/>
+                    <path d="M12 12c-3 0-6 2-6 5s3 5 6 5 6-2 6-5-3-5-6-5z" opacity="0.3"/>
+                </svg>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 reveal-text" style="animation-delay: 0.2s">
+                Happy Mother's Day
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-gray-600 mb-8 reveal-text font-light italic" style="animation-delay: 0.4s">
+                To the woman who gave me everything, including her heart
+            </p>
+            
+            <div class="reveal-text" style="animation-delay: 0.6s">
+                <button onclick="scrollToSection('letter')" class="pulse-glow bg-gradient-to-r from-pink-500 to-rose-500 text-white px-8 py-4 rounded-full text-lg font-semibold hover:from-pink-600 hover:to-rose-600 transition-all transform hover:scale-105 shadow-lg">
+                    Open Your Letter 💌
+                </button>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Love Letter Section -->
+    <section id="letter" class="py-20 px-4 relative">
+        <div class="max-w-3xl mx-auto">
+            <div class="bg-white/90 backdrop-blur-sm rounded-3xl shadow-2xl p-8 md:p-12 transform hover:scale-[1.01] transition-transform duration-500 border border-pink-100">
+                <div class="text-center mb-8">
+                    <div class="inline-block p-3 rounded-full bg-pink-100 mb-4">
+                        <svg class="w-8 h-8 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-2">A Letter to Mom</h2>
+                    <div class="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="prose prose-lg text-gray-600 leading-relaxed space-y-4 font-light">
+                    <p class="first-letter:text-5xl first-letter:font-bold first-letter:text-pink-500 first-letter:float-left first-letter:mr-2 first-letter:mt-[-4px]">
+                        Dear Mom,
+                    </p>
+                    <p>
+                        On this special day, I want you to know that you are the heartbeat of our family. Your love has been the constant rhythm that has guided me through every chapter of my life.
+                    </p>
+                    <p>
+                        You taught me that strength comes in many forms—sometimes it's loud and proud, but most often, it's found in the quiet moments: the way you stay up late when I'm sick, the way you remember exactly how I take my coffee, the way you believe in me even when I forget to believe in myself.
+                    </p>
+                    <p>
+                        Your sacrifices haven't gone unnoticed. Every dream you put on hold, every worry you hid behind a smile, every hug that healed more than you knew—thank you. Thank you for being my first teacher, my biggest cheerleader, and my forever friend.
+                    </p>
+                    <p>
+                        The world is brighter because you're in it. I hope today brings you as much joy as you've given me every single day of my life.
+                    </p>
+                    <p class="text-right mt-8 font-serif italic text-xl text-pink-600">
+                        With all my love,<br>
+                        Adam Mostafa
+                    </p>
+                </div>
+                
+                <div class="mt-8 pt-8 border-t border-pink-100 flex justify-center space-x-4">
+                    <button onclick="createConfetti()" class="flex items-center space-x-2 text-pink-600 hover:text-pink-700 transition-colors">
+                        <span>❤️</span>
+                        <span>Send Love</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories Gallery -->
+    <section id="memories" class="py-20 bg-white/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 gradient-text">Precious Memories</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">Every moment with you is a treasure I hold close to my heart</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Memory Card 1 -->
+                <div class="photo-card bg-white rounded-2xl overflow-hidden shadow-lg cursor-pointer group" onclick="showMemory(1)">
+                    <div class="h-64 bg-gradient-to-br from-pink-200 to-rose-200 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.4\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')] opacity-30"></div>
+                        <span class="text-6xl transform group-hover:scale-110 transition-transform duration-300">👩‍👧</span>
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Childhood Adventures</h3>
+                        <p class="text-gray-600 text-sm">Remember when we used to explore the world together, hand in hand?</p>
+                    </div>
+                </div>
+
+                <!-- Memory Card 2 -->
+                <div class="photo-card bg-white rounded-2xl overflow-hidden shadow-lg cursor-pointer group" onclick="showMemory(2)">
+                    <div class="h-64 bg-gradient-to-br from-purple-200 to-pink-200 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.4\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')] opacity-30"></div>
+                        <span class="text-6xl transform group-hover:scale-110 transition-transform duration-300">🍪</span>
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Kitchen Stories</h3>
+                        <p class="text-gray-600 text-sm">The secret ingredient in everything you make is always love.</p>
+                    </div>
+                </div>
+
+                <!-- Memory Card 3 -->
+                <div class="photo-card bg-white rounded-2xl overflow-hidden shadow-lg cursor-pointer group" onclick="showMemory(3)">
+                    <div class="h-64 bg-gradient-to-br from-rose-200 to-orange-200 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.4\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')] opacity-30"></div>
+                        <span class="text-6xl transform group-hover:scale-110 transition-transform duration-300">🌸</span>
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Growing Together</h3>
+                        <p class="text-gray-600 text-sm">Through every season of life, you've been my constant.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reasons Why -->
+    <section id="reasons" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 gradient-text">100 Reasons Why I Love You</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="reasons-grid">
+                <!-- Reasons will be populated by JavaScript -->
+            </div>
+            
+            <div class="text-center mt-12">
+                <button onclick="addMoreReasons()" class="bg-white text-pink-600 border-2 border-pink-500 px-8 py-3 rounded-full font-semibold hover:bg-pink-50 transition-colors">
+                    Show More Love 💕
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Footer -->
+    <footer class="bg-gradient-to-r from-pink-500 to-purple-600 text-white py-12 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-20"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h3 class="text-3xl font-bold mb-6">Make Every Day Mother's Day</h3>
+            <p class="text-lg mb-8 opacity-90">Because one day isn't enough to celebrate someone who means everything.</p>
+            
+            <div class="flex justify-center space-x-4 mb-8">
+                <button onclick="createHeartBurst()" class="bg-white text-pink-600 px-6 py-3 rounded-full font-bold hover:bg-pink-50 transition-colors transform hover:scale-105">
+                    Send Virtual Hug 🤗
+                </button>
+            </div>
+            
+            <p class="text-sm opacity-75">Made with endless love and gratitude by Adam Mostafa</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Memories -->
+    <div id="memory-modal" class="fixed inset-0 bg-black/80 hidden items-center justify-center z-50 p-4 backdrop-blur-sm" onclick="closeModal()">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-8 transform scale-95 transition-transform duration-300" onclick="event.stopPropagation()">
+            <div class="text-center">
+                <div id="modal-icon" class="text-6xl mb-4"></div>
+                <h3 id="modal-title" class="text-2xl font-bold mb-4 text-gray-800"></h3>
+                <p id="modal-content" class="text-gray-600 mb-6"></p>
+                <button onclick="closeModal()" class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-600 transition-colors">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Generate floating hearts
+        function createHearts() {
+            const container = document.getElementById('hearts-container');
+            const hearts = ['❤️', '💖', '💕', '💗', '💝', '💘'];
+            
+            setInterval(() => {
+                const heart = document.createElement('div');
+                heart.className = 'heart';
+                heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+                container.appendChild(heart);
+                
+                setTimeout(() => {
+                    heart.remove();
+                }, 20000);
+            }, 1000);
+        }
+
+        // Reasons data
+        const reasons = [
+            "Your unconditional love",
+            "Your warm hugs that fix everything",
+            "The way you always know what I need",
+            "Your strength inspires me daily",
+            "You make the best comfort food",
+            "Your laugh is my favorite sound",
+            "You believe in me when I don't",
+            "Your wisdom guides me always",
+            "You taught me kindness matters",
+            "Your patience knows no bounds",
+            "You celebrate my smallest wins",
+            "Your home is my safe haven",
+            "You remember every important date",
+            "Your advice is always golden",
+            "You make ordinary days special",
+            "Your sacrifices made me who I am",
+            "You never gave up on me",
+            "Your smile lights up rooms",
+            "You're my biggest cheerleader",
+            "You taught me to be strong"
+        ];
+
+        let displayedReasons = 0;
+
+        function displayReasons() {
+            const grid = document.getElementById('reasons-grid');
+            const toShow = Math.min(displayedReasons + 6, reasons.length);
+            
+            for (let i = displayedReasons; i < toShow; i++) {
+                const card = document.createElement('div');
+                card.className = 'bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 border-l-4 border-pink-400';
+                card.innerHTML = `
+                    <div class="flex items-start space-x-3">
+                        <span class="text-2xl font-bold text-pink-400">${i + 1}.</span>
+                        <p class="text-gray-700 font-medium text-lg">${reasons[i]}</p>
+                    </div>
+                `;
+                card.style.animation = `reveal 0.5s ease-out forwards`;
+                grid.appendChild(card);
+            }
+            displayedReasons = toShow;
+        }
+
+        function addMoreReasons() {
+            if (displayedReasons >= reasons.length) {
+                // Add custom reason input
+                const reason = prompt("Add your own reason why you love mom:");
+                if (reason) {
+                    const grid = document.getElementById('reasons-grid');
+                    const card = document.createElement('div');
+                    card.className = 'bg-gradient-to-r from-pink-50 to-purple-50 p-6 rounded-xl shadow-md border-l-4 border-purple-400';
+                    card.innerHTML = `
+                        <div class="flex items-start space-x-3">
+                            <span class="text-2xl font-bold text-purple-400">💜</span>
+                            <p class="text-gray-700 font-medium text-lg">${reason}</p>
+                        </div>
+                    `;
+                    grid.appendChild(card);
+                    createConfetti();
+                }
+            } else {
+                displayReasons();
+            }
+        }
+
+        // Modal functions
+        const memoryData = {
+            1: {
+                icon: '👩‍👧',
+                title: 'Childhood Adventures',
+                content: 'From teaching me how to ride a bike to exploring new cities together, every adventure was better because you were there. You showed me that the world is full of wonder and that curiosity is a gift.'
+            },
+            2: {
+                icon: '🍪',
+                title: 'Kitchen Stories',
+                content: 'It wasn\'t just about the food (though it was always delicious). It was about the stories shared over flour-dusted counters, the secret recipes passed down, and the love baked into every bite.'
+            },
+            3: {
+                icon: '🌸',
+                title: 'Growing Together',
+                content: 'As I grew older, our relationship evolved from parent-child to true friendship. You respected my independence while always keeping the door open. That balance is the greatest gift.'
+            }
+        };
+
+        function showMemory(id) {
+            const modal = document.getElementById('memory-modal');
+            const data = memoryData[id];
+            document.getElementById('modal-icon').textContent = data.icon;
+            document.getElementById('modal-title').textContent = data.title;
+            document.getElementById('modal-content').textContent = data.content;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('memory-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Confetti effect
+        function createConfetti() {
+            const colors = ['#ec4899', '#8b5cf6', '#f472b6', '#c084fc', '#fb7185'];
+            for (let i = 0; i < 50; i++) {
+                const confetti = document.createElement('div');
+                confetti.style.position = 'fixed';
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.top = '-10px';
+                confetti.style.width = '10px';
+                confetti.style.height = '10px';
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.borderRadius = '50%';
+                confetti.style.pointerEvents = 'none';
+                confetti.style.zIndex = '9999';
+                document.body.appendChild(confetti);
+                
+                const animation = confetti.animate([
+                    { transform: 'translateY(0) rotate(0deg)', opacity: 1 },
+                    { transform: `translateY(${window.innerHeight}px) rotate(${Math.random() * 360}deg)`, opacity: 0 }
+                ], {
+                    duration: Math.random() * 3000 + 2000,
+                    easing: 'cubic-bezier(0.25, 0.46, 0.45, 0.94)'
+                });
+                
+                animation.onfinish = () => confetti.remove();
+            }
+        }
+
+        function createHeartBurst() {
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = '❤️';
+                    heart.style.position = 'fixed';
+                    heart.style.left = '50%';
+                    heart.style.top = '50%';
+                    heart.style.fontSize = '24px';
+                    heart.style.pointerEvents = 'none';
+                    heart.style.zIndex = '9999';
+                    document.body.appendChild(heart);
+                    
+                    const angle = (Math.PI * 2 * i) / 30;
+                    const velocity = 200 + Math.random() * 200;
+                    const tx = Math.cos(angle) * velocity;
+                    const ty = Math.sin(angle) * velocity;
+                    
+                    heart.animate([
+                        { transform: 'translate(0, 0) scale(0)', opacity: 1 },
+                        { transform: `translate(${tx}px, ${ty}px) scale(1.5)`, opacity: 0 }
+                    ], {
+                        duration: 1500,
+                        easing: 'ease-out'
+                    }).onfinish = () => heart.remove();
+                }, i * 50);
+            }
+        }
+
+        // Smooth scroll
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+
+        // Initialize
+        window.addEventListener('load', () => {
+            createHearts();
+            displayReasons();
+        });
+
+        // Close modal on escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModal();
+        });
+    </script>
+</body>
+</html>
